@@ -9,8 +9,6 @@
 
 - 📫 How to reach me **azkarehman2598@gmail.com**
 
-- ⚡ Fun fact **I think I am funny**
-
 
 <p align="left">
 </p>
