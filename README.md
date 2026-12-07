@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00b4d8&height=200&section=header&text=Azka%20Rehman&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Researcher%20%E2%80%A2%20Medical%20Imaging%20%E2%80%A2%20Computer%20Vision&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5f6d,50:ff8c42,100:ffc371&height=200&section=header&text=Azka%20Rehman&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Researcher%20%E2%80%A2%20Medical%20Imaging%20%E2%80%A2%20Computer%20Vision&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=720&lines=Turning+routine+scans+into+early+warnings+%F0%9F%A9%BA;Foundation+models+%C3%97+survival+analysis+%C3%97+explainability;Trustworthy+AI+that+looks+at+the+right+anatomy+%F0%9F%94%8D;Curious+by+default.+Rigorous+by+design." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF8C42&center=true&vCenter=true&width=720&lines=Turning+routine+scans+into+early+warnings+%F0%9F%A9%BA;Foundation+models+%C3%97+survival+analysis+%C3%97+explainability;Trustworthy+AI+that+looks+at+the+right+anatomy+%F0%9F%94%8D;Curious+by+default.+Rigorous+by+design." alt="Typing SVG" /></a>
 
 📍 **San Francisco, CA** &nbsp;·&nbsp; 🔬 AI Research Engineer @ **Advisor Lauren** &nbsp;·&nbsp; 🎓 M.S. Biomedical Science, **Seoul National University**
 
 <a href="https://scholar.google.com/citations?user=l_B-GWgAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/azka-rehman-097640178/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://azkarehman.github.io"><img src="https://img.shields.io/badge/Website-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://azkarehman.github.io"><img src="https://img.shields.io/badge/Website-FF8C42?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="mailto:azkarehman2598@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
@@ -150,6 +150,6 @@ azka = {
 
 *If you're working on trustworthy AI, medical imaging, or foundation models — I'd love to hear from you.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:2c5364,100:0f2027&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc371,50:ff8c42,100:ff5f6d&height=110&section=footer" width="100%"/>
 
 </div>
